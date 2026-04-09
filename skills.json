@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "feishu-send-image-message",
+      "version": "0.3.0",
+      "path": "./feishu-send-image-message",
+      "description": "Upload a local image file to Feishu and send it to the current chat."
+    }
+  ]
+}

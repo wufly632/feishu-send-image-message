@@ -1,0 +1,7 @@
+{
+  "name": "feishu-send-image-message",
+  "version": "0.3.0",
+  "description": "Upload a local image file to Feishu and send it to the current chat.",
+  "tags": ["feishu", "image", "chat", "upload"],
+  "status": "stable"
+}
